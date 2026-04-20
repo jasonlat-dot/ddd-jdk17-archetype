@@ -1,0 +1,14 @@
+docker run -d -p 13308:3306 --privileged=true \
+-v /root/docker-compose-base/mysql/log:/var/log/mysql \
+-v /root/docker-compose-base/mysql/data:/var/lib/mysql \
+-v /root/docker-compose-base/mysql/conf:/etc/mysql/conf.d \
+-e MYSQL_ROOT_PASSWORD=lijiaqiang12@ \
+--name mysql_13308 \
+mysql:8
+
+
+docker exec -it
+
+vim /root/docker-compose-base/mysql/conf/my.cnf
+
+

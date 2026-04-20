@@ -1,0 +1,9 @@
+#set( $symbol_pound = '#' )
+#set( $symbol_dollar = '$' )
+#set( $symbol_escape = '\' )
+#file: noinspection SpringBootApplicationYaml
+spring:
+  config:
+    name: ${artifactId}
+  profiles:
+    active: dev
