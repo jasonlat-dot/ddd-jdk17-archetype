@@ -13,8 +13,6 @@ import org.springframework.scheduling.annotation.EnableScheduling;
 @Configurable
 @EnableScheduling
 @SpringBootApplication
-@MapperScan("${package}.infrastructure.dao")
-@ComponentScan(basePackages = {"com.jasonlat", "cc.jq1024.middleware"})
 public class Application {
 
     public static void main(String[] args){
